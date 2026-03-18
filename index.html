@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P3D Technologies Private Limited</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="./assets/Logo.png" alt="P3D Logo" class="nav-logo" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger-icon">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-nav-cta" href="#courses">Enroll Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- HERO SECTION -->
+  <section id="home" class="hero-section">
+    <!-- Infinite Carousel -->
+    <div class="hero-carousel">
+      <div class="hero-slide active" style="background-image: url('./assets/hero-one.png')"></div>
+      <div class="hero-slide" style="background-image: url('./assets/hero-two.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('./assets/hero-three.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('./assets/hero-four.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('./assets/hero-five.jpg')"></div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Content -->
+    <div class="container hero-content">
+      <div class="row justify-content-start">
+        <div class="col-lg-8">
+          <div class="hero-badge" id="heroBadge">
+            <span class="badge-dot"></span> India's Future Tech Leaders
+          </div>
+          <h1 class="hero-title" id="heroTitle">
+            Build. <span class="text-accent">Innovate.</span><br />Lead the Future.
+          </h1>
+          <p class="hero-subtitle" id="heroSubtitle">
+            Empowering students with Robotics, Electronics, 3D Design &amp; Automation — one project at a time.
+          </p>
+          <div class="hero-buttons" id="heroButtons">
+            <a href="#courses" class="btn btn-primary-brand me-3">Explore Courses <i class="fa fa-arrow-right ms-2"></i></a>
+            <a href="#team" class="btn btn-outline-brand">Who We Are</a>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <div class="hero-carousel-controls">
+      <button class="carousel-ctrl active" data-index="0"></button>
+      <button class="carousel-ctrl" data-index="1"></button>
+      <button class="carousel-ctrl" data-index="2"></button>
+      <button class="carousel-ctrl" data-index="3"></button>
+      <button class="carousel-ctrl" data-index="4"></button>
+
+    </div>
+
+
+  </section>
+
+<!-- TEAM SECTION -->
+  <section id="team" class="team-section section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-tag mx-auto">The People Behind P3D</div>
+        <h2 class="section-title">Meet Our <span class="text-accent">Team</span></h2>
+        <p class="section-subtitle">Passionate minds driving innovation, education, and technology forward every single day.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Head -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="team-card">
+            <div class="team-card-inner">
+              <div class="team-image-wrap">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80" alt="Head of Company" />
+                <div class="team-glow"></div>
+                <div class="team-social-overlay">
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fa fa-envelope"></i></a>
+                </div>
+              </div>
+              <div class="team-role-badge">Head</div>
+              <div class="team-info">
+                <h5>Rajesh Venkataraman</h5>
+                <span class="team-designation">Chief Executive Officer</span>
+                <p>Visionary leader with 15+ years in EdTech and Robotics. Rajesh founded P3D with a mission to bring future-ready skills to every Indian student.</p>
+                <div class="team-divider"></div>
+                <div class="team-stats-row">
+                  <div class="team-stat"><strong>15+</strong><span>Yrs Exp</span></div>
+                  <div class="team-stat"><strong>50+</strong><span>Schools</span></div>
+                  <div class="team-stat"><strong>1200+</strong><span>Students</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Admin -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+          <div class="team-card featured-team">
+            <div class="team-card-inner">
+              <div class="team-image-wrap">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Admin Head" />
+                <div class="team-glow"></div>
+                <div class="team-social-overlay">
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fa fa-envelope"></i></a>
+                </div>
+              </div>
+              <div class="team-role-badge">Admin</div>
+              <div class="team-info">
+                <h5>Priya Anandakrishnan</h5>
+                <span class="team-designation">Head of Administration</span>
+                <p>Operations expert ensuring every program runs seamlessly. Priya manages partnerships, school outreach, and the day-to-day excellence at P3D.</p>
+                <div class="team-divider"></div>
+                <div class="team-stats-row">
+                  <div class="team-stat"><strong>10+</strong><span>Yrs Exp</span></div>
+                  <div class="team-stat"><strong>30+</strong><span>Partners</span></div>
+                  <div class="team-stat"><strong>98%</strong><span>Satisfaction</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="team-card">
+            <div class="team-card-inner">
+              <div class="team-image-wrap">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Tech Lead" />
+                <div class="team-glow"></div>
+                <div class="team-social-overlay">
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-github"></i></a>
+                  <a href="#"><i class="fa fa-envelope"></i></a>
+                </div>
+              </div>
+              <div class="team-role-badge">Tech</div>
+              <div class="team-info">
+                <h5>Arjun Subramaniam</h5>
+                <span class="team-designation">Chief Technology Officer</span>
+                <p>Robotics engineer and full-stack developer who architects P3D's curriculum, builds learning platforms, and leads all technical innovation in-house.</p>
+                <div class="team-divider"></div>
+                <div class="team-stats-row">
+                  <div class="team-stat"><strong>12+</strong><span>Yrs Exp</span></div>
+                  <div class="team-stat"><strong>40+</strong><span>Projects</span></div>
+                  <div class="team-stat"><strong>8+</strong><span>Patents</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- ABOUT SECTION -->
+  <section id="about" class="about-section section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <!-- Image Column -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-duration="900">
+          <div class="about-image-wrapper">
+            <div class="about-image-main">
+              <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=700&q=80" alt="Students building robots" />
+            </div>
+            
+            <div class="about-experience-badge">
+              <span class="badge-year">3+</span>
+              <span class="badge-text">Years of<br/>Innovation</span>
+            </div>
+            <div class="about-glow-circle"></div>
+          </div>
+        </div>
+
+        <!-- Text Column -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-duration="900">
+          <div class="section-tag">About P3D Technologies</div>
+          <h2 class="section-title">
+            Let's Build <span class="text-accent">Future Innovators</span> Together
+          </h2>
+          <p class="about-lead">
+            P3D Technologies is an Indian technology company focused on <strong>Robotics, Electronics, 3D Design,</strong> and <strong>Automation</strong> education.
+          </p>
+          <p class="about-body">
+            We believe in <em>learning by building</em> and empower students with future-ready technical skills through structured, age-appropriate robotics programs. Our curriculum bridges the gap between classroom theory and real-world engineering.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <i class="fa fa-check-circle"></i>
+              <span>Age-appropriate robotics curriculum</span>
+            </div>
+            <div class="pillar-item">
+              <i class="fa fa-check-circle"></i>
+              <span>Hands-on project-based learning</span>
+            </div>
+            <div class="pillar-item">
+              <i class="fa fa-check-circle"></i>
+              <span>Industry-aligned skill development</span>
+            </div>
+            <div class="pillar-item">
+              <i class="fa fa-check-circle"></i>
+              <span>Certified expert instructors</span>
+            </div>
+          </div>
+
+          <div class="about-tagline">
+            <i class="fa fa-flag"></i> <em>"We innovate for Bharat."</em>
+          </div>
+
+          <a href="#courses" class="btn btn-primary-brand mt-4">Get Started <i class="fa fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- COURSES SECTION -->
+  <section id="courses" class="courses-section section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-tag mx-auto">Our Programs</div>
+        <h2 class="section-title">Explore Our <span class="text-accent">Courses</span></h2>
+        <p class="section-subtitle">Structured programs designed to spark curiosity and build real-world skills.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Course Card 1 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="course-card">
+            <div class="course-card-image">
+              <img src="https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?w=600&q=80" alt="Robotics Basics" />
+              <div class="course-badge">Beginner</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-meta">
+                <span><i class="fa fa-clock"></i> 8 Weeks</span>
+              </div>
+              <h5>3D Modeling & Design</h5>
+              <p>Makes them creative to create custom robots.</p>
+              <div class="course-card-footer">
+                    <div class="course-instructor">
+                    </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfyorVFyOJ2t8h7zKIH1s3Serid1Ypi1Xso0rkc7B_DxE3x3g/viewform" target="_blank" class="btn btn-course">Enroll <i class="fa fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 2 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="course-card featured">
+            <div class="course-featured-label">Most Popular</div>
+            <div class="course-card-image">
+              <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=600&q=80" alt="3D Design" />
+              <div class="course-badge">Intermediate</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-meta">
+                <span><i class="fa fa-clock"></i> 10 Weeks</span>
+              </div>
+              <h5>Electronic Circuit Simulation</h5>
+              <p>Removes the fear of electronics.</p>
+              <div class="course-card-footer">
+                <div class="course-instructor">
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfyorVFyOJ2t8h7zKIH1s3Serid1Ypi1Xso0rkc7B_DxE3x3g/viewform" target="_blank" class="btn btn-course">Enroll <i class="fa fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 3 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="course-card">
+            <div class="course-card-image">
+              <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600&q=80" alt="Electronics" />
+              <div class="course-badge">Advanced</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-meta">
+                <span><i class="fa fa-clock"></i> 12 Weeks</span>
+              </div>
+              <h5>Practical Electronics </h5>
+              <p>Use real components to create circuits.</p>
+              <div class="course-card-footer">
+                <div class="course-instructor">
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfyorVFyOJ2t8h7zKIH1s3Serid1Ypi1Xso0rkc7B_DxE3x3g/viewform" target="_blank" class="btn btn-course">Enroll <i class="fa fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 4 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="course-card">
+            <div class="course-card-image">
+              <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=600&q=80" alt="AI & Automation" />
+              <div class="course-badge">Advanced</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-meta">
+                <span><i class="fa fa-clock"></i> 16 Weeks</span>
+              </div>
+              <h5>Soldering & Hardware Assembly</h5>
+              <p>Builds the physical Robo.</p>
+              <div class="course-card-footer">
+                <div class="course-instructor">
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfyorVFyOJ2t8h7zKIH1s3Serid1Ypi1Xso0rkc7B_DxE3x3g/viewform" target="_blank" class="btn btn-course">Enroll <i class="fa fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 5 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="course-card">
+            <div class="course-card-image">
+              <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&q=80" alt="Drone Tech" />
+              <div class="course-badge">Intermediate</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-meta">
+                <span><i class="fa fa-clock"></i> 8 Weeks</span>
+              </div>
+              <h5>Arduino/ESP32 programming</h5>
+              <p>Implements smart controls for the Robo.</p>
+              <div class="course-card-footer">
+                <div class="course-instructor">
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfyorVFyOJ2t8h7zKIH1s3Serid1Ypi1Xso0rkc7B_DxE3x3g/viewform" target="_blank" class="btn btn-course">Enroll <i class="fa fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Card 6 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="course-card">
+            <div class="course-card-image">
+              <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=600&q=80" alt="App Dev" />
+              <div class="course-badge">Beginner</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-meta">
+                <span><i class="fa fa-clock"></i> 10 Weeks</span>
+              </div>
+              <h5>Mobile App</h5>
+              <p>Creates an App to operate the Robo.</p>
+              <div class="course-card-footer">
+                <div class="course-instructor">
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfyorVFyOJ2t8h7zKIH1s3Serid1Ypi1Xso0rkc7B_DxE3x3g/viewform" target="_blank" class="btn btn-course">Enroll <i class="fa fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Strip -->
+      <div class="courses-cta-strip mt-5" data-aos="fade-up">
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <h5>Not sure which course is right for you?</h5>
+            <p>Talk to our expert advisors — free consultation for every student.</p>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <a href="#contact" class="btn btn-primary-brand">Book Free Counselling</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- SERVICES SECTION -->
+  <section id="services" class="services-section section-padding">
+    <!-- Background circuit lines (decorative) -->
+    <div class="services-bg-circuit"></div>
+
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-tag mx-auto">What We Offer</div>
+        <h2 class="section-title">Our <span class="text-accent">Services</span></h2>
+        <p class="section-subtitle">Beyond education — we build tech solutions that power real businesses.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Service 1 -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-card">
+            <div class="service-icon-wrap">
+              <i class="fa fa-code"></i>
+              <div class="service-icon-ring"></div>
+            </div>
+            <h5>Website Development</h5>
+            <p>From landing pages to full-stack web platforms — clean, fast, and conversion-ready websites built for modern businesses.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> Responsive Design</li>
+              <li><i class="fa fa-check"></i> SEO Optimized</li>
+              <li><i class="fa fa-check"></i> CMS Integration</li>
+            </ul>
+            <a href="#contact" class="service-link">Get Quote <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card">
+            <div class="service-icon-wrap">
+              <i class="fa fa-mobile-alt"></i>
+              <div class="service-icon-ring"></div>
+            </div>
+            <h5>App Development</h5>
+            <p>Native and cross-platform mobile apps designed for performance, elegant UX, and rapid deployment on iOS and Android.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> iOS &amp; Android</li>
+              <li><i class="fa fa-check"></i> Real-time Features</li>
+              <li><i class="fa fa-check"></i> API Integration</li>
+            </ul>
+            <a href="#contact" class="service-link">Get Quote <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card featured-service">
+            <div class="service-featured-tag">Signature</div>
+            <div class="service-icon-wrap">
+              <i class="fa fa-cube"></i>
+              <div class="service-icon-ring"></div>
+            </div>
+            <h5>3D Construction</h5>
+            <p>Professional 3D modeling, architectural visualization, product prototyping, and additive manufacturing solutions.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> CAD / CAM Design</li>
+              <li><i class="fa fa-check"></i> 3D Printing</li>
+              <li><i class="fa fa-check"></i> Rapid Prototyping</li>
+            </ul>
+            <a href="#contact" class="service-link">Get Quote <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card featured-service">
+            <div class="service-featured-tag">Signature</div>
+            <div class="service-icon-wrap">
+              <i class="fa fa-robot"></i>
+              <div class="service-icon-ring"></div>
+            </div>
+            <h5>Robotics</h5>
+            <p>Custom robotics solutions for industrial automation, educational kits, R&amp;D projects, and competitive robotics systems.</p>
+            <ul class="service-features">
+              <li><i class="fa fa-check"></i> Custom Robots</li>
+              <li><i class="fa fa-check"></i> Automation Systems</li>
+              <li><i class="fa fa-check"></i> IoT Integration</li>
+            </ul>
+            <a href="#contact" class="service-link">Get Quote <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- EVENTS SECTION -->
+  <section id="events" class="events-section section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-tag mx-auto">What's Happening</div>
+        <h2 class="section-title">Our <span class="text-accent">Events</span> Journey</h2>
+        <p class="section-subtitle">Competitions, workshops, and open days — be part of the action.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Event 1 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="event-card">
+            <div class="event-image">
+              <img src="./assets/event-one.png" alt="Robotics Championship" />
+              <!-- <div class="event-date-badge">
+                <span class="event-day">15</span>
+                <span class="event-month">APR</span>
+              </div> -->
+            </div>
+            <div class="event-body">
+              <div class="event-tag"><i class="fa fa-trophy"></i> workshop</div>
+              <h5>National Robotics Championship 2025</h5>
+              <p>Compete with top student innovators from across India in our flagship robotics battle.</p>
+              <div class="event-meta">
+                <span><i class="fa fa-map-marker-alt"></i>Coimbatore, Tamil Nadu</span>
+                <span><i class="fa fa-users"></i>80+ Participants</span>
+              </div>
+              <a href="#" class="btn btn-event-register">Register Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <!-- <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="event-card">
+            <div class="event-image">
+              <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=600&q=80" alt="Open Day" />
+              <div class="event-date-badge">
+                <span class="event-day">22</span>
+                <span class="event-month">APR</span>
+              </div>
+            </div>
+            <div class="event-body">
+              <div class="event-tag"><i class="fa fa-door-open"></i> Open Day</div>
+              <h5>P3D Innovation Open Campus Day</h5>
+              <p>Visit our labs, meet our instructors, and see live demonstrations of student projects.</p>
+              <div class="event-meta">
+                <span><i class="fa fa-map-marker-alt"></i> P3D HQ, Coimbatore</span>
+                <span><i class="fa fa-users"></i> Free Entry</span>
+              </div>
+              <a href="#" class="btn btn-event-register">Register Now</a>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Event 3 -->
+        <!-- <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="event-card">
+            <div class="event-image">
+              <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=600&q=80" alt="Graduation" />
+              <div class="event-date-badge">
+                <span class="event-day">05</span>
+                <span class="event-month">MAY</span>
+              </div>
+            </div>
+            <div class="event-body">
+              <div class="event-tag"><i class="fa fa-graduation-cap"></i> Ceremony</div>
+              <h5>Student Graduation &amp; Awards Ceremony</h5>
+              <p>Celebrate the achievements of our batch completers and award top innovators.</p>
+              <div class="event-meta">
+                <span><i class="fa fa-map-marker-alt"></i> Town Hall, Coimbatore</span>
+                <span><i class="fa fa-users"></i> By Invitation</span>
+              </div>
+              <a href="#" class="btn btn-event-register">Register Now</a>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+<!-- TESTIMONIALS SECTION -->
+  <section class="testimonials-section section-padding">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-tag mx-auto">Student Stories</div>
+        <h2 class="section-title">What Our <span class="text-accent">Students Say</span></h2>
+      </div>
+
+      <div class="testimonial-carousel-wrapper" data-aos="fade-up" data-aos-delay="100">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fa fa-quote-left"></i></div>
+              <p>This program helped me understand the democratic process while also developing practical robotics skills. It was a unique and enriching learning experience.</p>
+              <div class="testimonial-author">
+                <img src="./assets/studentimage.jpeg" alt="Student" />
+                <div>
+                  <strong>Aryan Patel</strong>
+                  <span>Robotics Student</span>
+                </div>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fa fa-quote-left"></i></div>
+              <p>The Robotics course at P3D Technologies was an excellent learning experience. I gained hands-on knowledge of robotic systems and robotic arms through practical sessions. The trainers explained concepts clearly, making robotics easier to understand and boosting my interest in technology.</p>
+              <div class="testimonial-author">
+                <img src="./assets/studentimage.jpg" alt="Parent" />
+                <div>
+                  <strong>Meena Krishnan</strong>
+                  <span>Robotics Student</span>
+                </div>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-quote"><i class="fa fa-quote-left"></i></div>
+              <p>"The IoT and Electronics course gave me real skills I used to build a smart irrigation system that won our district tech fair. Incredible experience!"</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=80&q=80" alt="Student" />
+                <div>
+                  <strong>Suresh Raj</strong>
+                  <span>Electronics Student</span>
+                </div>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i>
+              </div>
+            </div>
+          </div> -->
+        </div>
+        <div class="testimonial-dots" id="testimonialDots">
+          <button class="t-dot active"></button>
+          <button class="t-dot"></button>
+          <!-- <button class="t-dot"></button> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- CONTACT / CTA SECTION -->
+  <section id="contact" class="contact-section section-padding">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <!-- Left: Info -->
+        <div class="col-lg-5" data-aos="fade-up">
+          <div class="section-tag">Reach Us</div>
+          <h2 class="section-title">Let's Start <span class="text-accent">Something Great</span></h2>
+          <p class="mb-4">Whether you're a student, parent, school, or business — we'd love to hear from you. Reach out and our team will respond within 3-4 business days.</p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fa fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Address</strong>
+                <span>Madurai and Chennai, Tamil Nadu, India.</span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fa fa-phone"></i></div>
+              <div>
+                <strong>Phone</strong>
+                <span><a href="tel:+919940024832" target="_blank">+91 9940024832</a></span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fa fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span><a href="mailto:hello@p3dee.com" target="_blank">hello@p3dee.com</a></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="col-lg-7" data-aos="fade-up">
+          <div class="contact-form-card">
+            <h5>Send Us a Message</h5>
+            <div class="row g-3 mt-2">
+              <div class="col-md-6">
+                <input type="text" class="form-control contact-input" placeholder="Your Full Name" />
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="form-control contact-input" placeholder="Email Address" />
+              </div>
+              <div class="col-md-6">
+                <input type="tel" class="form-control contact-input" placeholder="Phone Number" />
+              </div>
+              <div class="col-md-6">
+                <select class="form-control contact-input">
+                  <option value="" disabled selected>I'm interested in...</option>
+                  <option>3D Modeling & Design</option>
+                  <option>Electronic Circuit Simulation</option>
+                  <option>Practical Electronics</option>
+                  <option>Soldering & Hardware Assembly</option>
+                  <option>Arduino/ESP32 programming</option>
+                  <option>Mobile App</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <textarea class="form-control contact-input" rows="4" placeholder="Tell us more..."></textarea>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-primary-brand w-100 py-3">
+                  Send Message <i class="fa fa-paper-plane ms-2"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="row g-5 footer-top">
+        <!-- Brand -->
+        <div class="col-lg-4 col-md-6">
+          <img src="./assets/Logo.png" alt="P3D" class="footer-logo" />
+          <p class="footer-about">P3D Technologies empowers the next generation of Indian innovators through hands-on robotics, electronics, 3D design, and automation education.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@p3dee" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h6 class="footer-heading">Menu</h6>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Courses -->
+        <div class="col-lg-3 col-md-6">
+          <h6 class="footer-heading">Our Courses</h6>
+          <ul class="footer-links">
+            <li><a href="#courses">3D Modeling & Design</a></li>
+            <li><a href="#courses">Electronic Circuit Simulation</a></li>
+            <li><a href="#courses">Practical Electronics</a></li>
+            <li><a href="#courses">Soldering & Hardware Assembly</a></li>
+            <li><a href="#courses">Arduino/ESP32 programming</a></li>
+            <li><a href="#courses">Mobile App</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-lg-3 col-md-6">
+          <h6 class="footer-heading">Stay Updated</h6>
+          <p class="footer-newsletter-text">Subscribe for event updates, new courses, and tech news.</p>
+          <div class="footer-newsletter">
+            <input type="email" placeholder="Your email address" />
+            <button><i class="fa fa-paper-plane"></i></button>
+          </div>
+          <div class="footer-contact-mini mt-3">
+            <p><i class="fa fa-map-marker-alt"></i>Madurai and Chennai, Tamil Nadu</p>
+            <p><i class="fa fa-id-card"></i>33AANCP1932A1ZU</p>
+            <p><i class="fa fa-envelope"></i> <a href="mailto:hello@p3dee.com" target="_blank"></a>hello@p3dee.com</a></p>
+            <p><i class="fa fa-phone"></i> <a href="tel:+919940024832" target="_blank">+91 9940024832</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 P3D Technologies Private Limited. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+<!-- Back to Top -->
+  <button class="back-to-top" id="backToTop"><i class="fa fa-arrow-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
